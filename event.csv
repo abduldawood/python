@@ -1,0 +1,16 @@
+event_id,event_name,venue,date,time,team_size,fee,capacity
+E01,Code Sprint,Lab 1,2026-12-20,10:00,2,100,60
+E02,Quiz Mania,Seminar Hall,2026-12-20,11:30,3,50,120
+E03,Robo Race,Main Ground,2026-12-21,09:00,4,200,40
+E04,Photo Walk,Garden,2026-12-21,16:00,1,0,30
+E05,Debate Night,Auditorium,2026-12-22,18:00,2,,150
+E06,Hackathon,Lab 2,2026-12-22,09:30,4,300,50
+E07,Treasure Hunt,Campus,2026-13-05,14:00,5,75,80
+E08,Dance Battle,Auditorium,2026-12-23,17:30,six,150,200
+E09,Short Film Show,Seminar Hall,2026-12-23,15:00,1,25,-10
+E10,Gaming Arena,Lab 3,2026-12-24,10:00,2,120,32
+E01,Duplicate Event,Lab 1,2026-12-24,12:00,2,100,60
+E11,Poster Making,Room 204,2026-12-24,11:00,1,20,45
+E12,Singing Contest,Auditorium,25:61,19:00,1,60,150
+E13,Chess Cup,Room 101,2026-12-25,10:00,1,40
+E14,Rangoli,Courtyard,2026-12-25,09:00,2,30,70
